@@ -1,5 +1,12 @@
-# Skill Swap Hub - CHT2520 Assignment 2
-## Muhammad Ehtesham Siddiqui (U2366447)
+# Skill Swap Hub (Laravel)
+
+| At a glance | |
+|---|---|
+| Built by | Muhammad Ehtesham Siddiqui, CHT2520 Advanced Web Programming, University of Huddersfield |
+| What it does | A community site where people list skills they can teach, browse offers by category and manage their own listings |
+| Tech stack | PHP 8.2, Laravel 12, Blade, Tailwind CSS, Alpine.js, SQLite, Laravel Breeze, Laravel Socialite |
+| Key features | Sign up and login, Google and GitHub sign in, policies so users can only edit their own offers, Eloquent relationships, search and filters, user dashboard |
+| Run it locally | See Installation and Setup below |
 
 ## 1. Introduction
 
